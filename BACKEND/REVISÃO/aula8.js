@@ -30,7 +30,7 @@ const arquivo = __dirname + "/produtos.json";
 
 
 if(!fs.existsSync(arquivo)){
-    fs.watchFile(arquivo, "[]", "utf8");
+    fs.writeFileSync(arquivo, "[]", "utf8");
 }
 
 
@@ -42,7 +42,7 @@ try{
         throw new Error("o arquivo precisa conter um array.")
     }
 } catch(erro) {
-    console.log("nao foi possivel ler produtos.json. confirra o arquivo")
+    console.log("nao foi possivel ler produtos.json. confira o arquivo")
     process.exit(1);
 }
 
@@ -88,7 +88,6 @@ function cadastrarProduto(id, nome, quantidade){
     
 }
 
-
 while (true){
     console.log("\n CADASTRO DE PRODUTO");
     const id  = Number(input("ID: (0 para sair)"));
@@ -102,4 +101,4 @@ while (true){
     
 }
 
-// trim vai limpar qualqer espaço em branco.
+// trim vai limpar qualquer espaço em branco.
