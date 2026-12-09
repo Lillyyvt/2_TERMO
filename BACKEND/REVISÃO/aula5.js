@@ -23,10 +23,10 @@ const arquivo = path.join(__dirname, "materiais.json");
 const texto = fs.readFileSync(arquivo, "utf8")
 const recuperados = JSON.parse(texto);
 console.log(recuperados[0].nome);
-console.log("Quantidade: ${recuperados[0].quantidade}") 
+console.log(`Quantidade: ${recuperados[0].quantidade}`) 
 
 try {
-    JSON.parse('[{"id":1 "nome": "Mouse}]')
+    JSON.parse('[{"id":1, "nome": "Mouse}]')
  } catch (erro){
         console.log("JSON invalido: falta de virgula entre id e nome.")
     }
