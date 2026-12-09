@@ -58,7 +58,7 @@ function buscarIndice(produtos, id){
 
 
 function cadastrarProduto(id, nome, quantidade){
-    if (!Number.isInteger(id) || id <= 0) {
+    if (!Number.isInteger(id) || id <= 0) { // id diferente de 0
         console.log("o ID deve ser um inteiro positivo");
         return;
     }
@@ -105,3 +105,8 @@ while (true){
 // catch : erro
 // try: tente isso
 // caso o try não de certo, ele joga para o catch(erro).
+// "[]": array
+// return -1: ele entende que não é array, retornando o erro(-1).
+// i: indice 
+// true: premite que a pessoa termine o programa
+// __dirname: está na mesma pasta que esta sendo executado a programa.
