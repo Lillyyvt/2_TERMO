@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": 4,
+    "nome": "nutella",
+    "quantidade": 109
+  },
+  {
+    "id": 5,
+    "nome": "7belo",
+    "quantidade": 10
+  },
+  {
+    "id": 7,
+    "nome": "hamburguer",
+    "quantidade": 2
+  },
+  {
+    "id": 2,
+    "nome": "brownie",
+    "quantidade": 50
+  }
+]

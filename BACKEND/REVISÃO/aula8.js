@@ -102,3 +102,6 @@ while (true){
 }
 
 // trim vai limpar qualquer espaço em branco.
+// catch : erro
+// try: tente isso
+// caso o try não de certo, ele joga para o catch(erro).
