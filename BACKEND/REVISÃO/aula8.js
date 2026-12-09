@@ -35,10 +35,10 @@ if(!fs.existsSync(arquivo)){
 
 
 let produtos;
-try{
+try {
     const texto = fs.readFileSync(arquivo, "utf8");
     produtos = JSON.parse(texto);
-    if (!arrayBuffer.isArray(produtos)) {
+    if (!Array.isArray(produtos)) {
         throw new Error("o arquivo precisa conter um array.")
     }
 } catch(erro) {
